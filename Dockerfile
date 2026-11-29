@@ -112,4 +112,4 @@ COPY --from=builder /tmp/xng/target/release/xng /opt/xng
 COPY --from=builder /CONTAINER_VERSION /CONTAINER_VERSION
 
 # Add healthcheck
-HEALTHCHECK --start-period=3600s --interval=600s CMD /scripts/healthcheck.sh
+HEALTHCHECK --start-period=3600s --interval=600s CMD ["/scripts/healthcheck.sh"]
